@@ -55,6 +55,15 @@
    "/vue/ag2/shared-state/agent-readonly",
    "/vue/ag2/troubleshooting/debug-mode",
    "/vue/ag2/vs-code-extension"
-  ]
+  ],
+  "/ag2/generative-ui/components/theming": [],
+  "/ag2/generative-ui/components/standard-catalog": [],
+  "/ag2/generative-ui/components": [],
+  "/ag2/generative-ui/components/catalogs": [],
+  "/ag2/generative-ui/components/surfaces": [],
+  "/ag2/generative-ui/components/state-and-actions": [],
+  "/ag2/generative-ui/components/transports": [],
+  "/ag2/generative-ui/components/markdown-mode": [],
+  "/ag2/generative-ui/components/from-a2ui": []
  }
 }

@@ -26,6 +26,16 @@ const routes: Record<string, unknown> = {
   "/governed-actions": page(() => import("./pages/GovernedActionsApp.vue")),
   "/webmcp": page(() => import("./pages/WebmcpApp.vue")),
   "/subagents": page(() => import("./pages/SubagentsApp.vue")),
+  // Declarative generative UI (https://docs.copilotkit.ai/ag2/generative-ui/components/...): one folder per page in ./pages/declarative/
+  "/components": page(() => import("./pages/declarative/components/Page.vue")),
+  "/surfaces": page(() => import("./pages/declarative/surfaces/Page.vue")),
+  "/catalogs": page(() => import("./pages/declarative/catalogs/Page.vue")),
+  "/standard-catalog": page(() => import("./pages/declarative/standard-catalog/Page.vue")),
+  "/state-and-actions": page(() => import("./pages/declarative/state-and-actions/Page.vue")),
+  "/theming": page(() => import("./pages/declarative/theming/Page.vue")),
+  "/transports": page(() => import("./pages/declarative/transports/Page.vue")),
+  "/markdown-mode": page(() => import("./pages/declarative/markdown-mode/Page.vue")),
+  "/from-a2ui": page(() => import("./pages/declarative/from-a2ui/Page.vue")),
 };
 const Root = routes[location.pathname.replace(/\/$/, "") || "/"] ?? QuickstartApp;
 </script>

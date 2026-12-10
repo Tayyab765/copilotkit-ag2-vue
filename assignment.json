@@ -342,6 +342,164 @@
    "notes": [],
    "links": [],
    "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": false,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Main sidebar (Generative UI > Declarative, Vue tab); not in the Vue sidebar. Runs on the framework's agent, not the page's step 2 BuiltInAgent.",
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    15
+   ],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    16
+   ],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Overview page only; the per-component pages are out of scope (owner, 2026-12-04).",
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "state-and-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    17
+   ],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/theming",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/transports",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
+  },
+  {
+   "id": "from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/ag2/generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "sidebarRoot": "ag2",
+   "status": "✅",
+   "findings": [
+    18
+   ],
+   "notes": [
+    "Probe 2026-12-10: 2/2 pass on the AG2 /default agent."
+   ],
+   "links": []
   }
  ]
 }

@@ -1,7 +1,7 @@
 # Findings: CopilotKit docs, AG2 + Vue
 
-Open doc defects for https://docs.copilotkit.ai/vue/ag2 (Vue 3 + Vite frontend, AG2 Python backend). Page statuses come from the team QA doc (`team-testing-doc.docx`, AG2 > Guides (Vue) and AG2 > Quickstart); MCP Apps (✅) and Build with agents (N/A) are not in it and were set by the owner. No probes were run to set statuses.
-Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8, zod 4.6.7; ag2 1.4.0 (`ag2[ag-ui,openai]`), fastapi 0.165.0, uvicorn 0.55.0; Python 3.13.15, Node 24.21.0, npm 12.2.0; Microsoft Windows 11 Home Single Language. Docs: https://docs.copilotkit.ai/vue/ag2 (snapshot 2026-12-10).
+Open doc defects for https://docs.copilotkit.ai/vue/ag2 (Vue 3 + Vite frontend, AG2 Python backend). Page statuses come from the team QA doc (`team-testing-doc.docx`, AG2 > Guides (Vue) and AG2 > Quickstart); MCP Apps (✅) and Build with agents (N/A) are not in it and were set by the owner. No probes were run to set statuses, except for the Declarative pages (Components and surfaces + sub-pages, AG2 main sidebar, Vue tab), which have no team-doc row for AG2 Vue and were set from two probes each.
+Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8, zod 4.6.7; ag2 1.4.0 (`ag2[ag-ui,openai]`), fastapi 0.165.0, uvicorn 0.55.0; Python 3.13.15, Node 24.21.0, npm 12.2.0; Microsoft Windows 11 Home Single Language. Docs: https://docs.copilotkit.ai/vue/ag2 (snapshot 2026-12-10); the Declarative pages: https://docs.copilotkit.ai/ag2/generative-ui/components (read 2026-12-10).
 
 ## Dev blockers
 
@@ -28,5 +28,11 @@ Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, 
 - **#11** MCP Apps: `agents: { default: agent }` uses an undefined `agent`; the server URL is the `mcp.example.com` placeholder.
 - **#12** Governed Actions: no agent shown; `handleApproval` calls `executeSideEffect`, never defined.
 - **#13** Slots: two different snippets are both titled `SupportChat.vue`.
+
+- **#14** [Components and surfaces](https://docs.copilotkit.ai/ag2/generative-ui/components): the Vue tab sets up only a `BuiltInAgent` (step 2); for an AG2 agent the page says only "Do step 3 only ... Your agent must pass the run's tools and context to its model" (no AG2 code). On that setup (AG2 `AGUIStream` agent) the step 4 prompt "Compare the Starter, Team, and Enterprise plans in a table" gets a question back ("Which product or service...?", also on [Transports](https://docs.copilotkit.ai/ag2/generative-ui/components/transports)); the table renders once the reader answers.
+- **#15** [Surfaces](https://docs.copilotkit.ai/ag2/generative-ui/components/surfaces): `FeaturedProducts.vue` imports `../product`, `../shop-ui` and `./ProductRow.vue`, which the page never shows (`shop-ui` is on the next page, Catalogs); no product source is given, so "Show me cheap running shoes" gets a question back (budget / no catalog); with products in a follow-up the agent swaps the Featured Products row.
+- **#16** [Catalogs](https://docs.copilotkit.ai/ag2/generative-ui/components/catalogs): `ProductCard`'s description says "Copy every value from a product of a tool result", but no page gives that tool; the products have to be given in the prompt.
+- **#17** [State and actions](https://docs.copilotkit.ai/ag2/generative-ui/components/state-and-actions): two separate `src/shop-ui.ts` snippets (state + `bind`, then `functions` + `events`) for the same `ProductCard` must be merged by hand; `useCartStore` (`./cart-store`) is never shown, the snippets leave out the `z`, `createGenerativeUI` and `ProductCard` imports, and the page's `ProductCard.vue` never renders the bound `inCart`.
+- **#18** [Adopt from A2UI](https://docs.copilotkit.ai/ag2/generative-ui/components/from-a2ui): the Vue "After" catalog uses `Airport`, `Arrow` and `z` without defining or importing them.
 
 ## Build-only
