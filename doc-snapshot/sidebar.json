@@ -1,0 +1,121 @@
+{
+ "root": "vue/ag2",
+ "savedAt": "2026-12-10",
+ "pages": [
+  {
+   "url": "/vue/ag2",
+   "name": "Quickstart",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/ag2/build-with-agents",
+   "name": "Build with agents",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/ag2/intelligence/overview",
+   "name": "Intelligence",
+   "group": "Search⌘K"
+  },
+  {
+   "url": "/vue/ag2/frontend-tools",
+   "name": "Frontend Tools",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/ag2/webmcp",
+   "name": "WebMCP",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/ag2/multi-agent/subagents",
+   "name": "Sub-agents",
+   "group": "Agent capabilities"
+  },
+  {
+   "url": "/vue/ag2/telemetry",
+   "name": "Open-source telemetry",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/vue/ag2/community-frameworks",
+   "name": "Community frameworks",
+   "group": "Other > Troubleshooting"
+  },
+  {
+   "url": "/vue/ag2/prebuilt-components",
+   "name": "Prebuilt Components",
+   "group": "Basics > Chat"
+  },
+  {
+   "url": "/vue/ag2/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/ag2/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/ag2/custom-look-and-feel/slots",
+   "name": "Slots (Subcomponents)",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/vue/ag2/custom-look-and-feel/headless-ui",
+   "name": "Fully Headless UI",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/vue/ag2/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/vue/ag2/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/vue/ag2/shared-state",
+   "name": "Shared State",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/ag2/shared-state/rendering-in-app",
+   "name": "Render agent state in your app",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/ag2/shared-state/agent-readonly",
+   "name": "Agent Read-Only Context",
+   "group": "Interactivity > Shared state"
+  },
+  {
+   "url": "/vue/ag2/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/vue/ag2/human-in-the-loop",
+   "name": "HITL Overview",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/ag2/human-in-the-loop/governed-actions",
+   "name": "Governed Action Approval UI",
+   "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/vue/ag2/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/vue/ag2/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
+  }
+ ]
+}

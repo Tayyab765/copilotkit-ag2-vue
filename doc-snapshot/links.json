@@ -1,0 +1,60 @@
+{
+ "root": "vue/ag2",
+ "savedAt": "2026-12-10",
+ "pages": {
+  "/vue/ag2/frontend-tools": [],
+  "/vue/ag2/telemetry": [],
+  "/vue/ag2": [
+   "/vue/ag2/backend/copilot-runtime",
+   "/vue/ag2/inspector"
+  ],
+  "/vue/ag2/multi-agent/subagents": [
+   "/vue/ag2/shared-state",
+   "/vue/ag2/shared-state/streaming"
+  ],
+  "/vue/ag2/build-with-agents": [],
+  "/vue/ag2/webmcp": [
+   "/vue/ag2/frontend-tools"
+  ],
+  "/vue/ag2/prebuilt-components": [],
+  "/vue/ag2/prebuilt-components/copilot-threads-drawer": [],
+  "/vue/ag2/headless-threads": [
+   "/vue/ag2/intelligence/quickstart",
+   "/vue/ag2/intelligence/self-hosting",
+   "/vue/ag2/intelligence/threads-explained",
+   "/vue/ag2/threads-import"
+  ],
+  "/vue/ag2/community-frameworks": [],
+  "/vue/ag2/custom-look-and-feel/headless-ui": [],
+  "/vue/ag2/custom-look-and-feel/slots": [],
+  "/vue/ag2/generative-ui/mcp-apps": [],
+  "/vue/ag2/generative-ui/tool-based": [],
+  "/vue/ag2/generative-ui/tool-rendering": [],
+  "/vue/ag2/shared-state/rendering-in-app": [],
+  "/vue/ag2/shared-state": [],
+  "/vue/ag2/shared-state/agent-readonly": [],
+  "/vue/ag2/vs-code-extension": [
+   "/vue/ag2/troubleshooting/event-inspector"
+  ],
+  "/vue/ag2/human-in-the-loop": [],
+  "/vue/ag2/human-in-the-loop/governed-actions": [],
+  "/vue/ag2/inspector": [
+   "/vue/ag2/AG-UI-Streams",
+   "/vue/ag2/agent-config",
+   "/vue/ag2/agentic-protocols/ag-ui",
+   "/vue/ag2/backend/copilot-runtime",
+   "/vue/ag2/backend/runtime-endpoints",
+   "/vue/ag2/frontend-tools",
+   "/vue/ag2/headless-threads",
+   "/vue/ag2/intelligence/learned-skills",
+   "/vue/ag2/intelligence/overview",
+   "/vue/ag2/intelligence/quickstart",
+   "/vue/ag2/learning",
+   "/vue/ag2/quickstart",
+   "/vue/ag2/shared-state",
+   "/vue/ag2/shared-state/agent-readonly",
+   "/vue/ag2/troubleshooting/debug-mode",
+   "/vue/ag2/vs-code-extension"
+  ]
+ }
+}
