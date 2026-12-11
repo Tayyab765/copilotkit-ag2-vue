@@ -293,7 +293,8 @@
     6
    ],
    "notes": [
-    "Team doc (AG2 > Guides (Vue)): ✅. searchOrders() is never defined on the page (stubbed)."
+    "Team doc (AG2 > Guides (Vue)): ✅. searchOrders() is never defined on the page (stubbed).",
+    "Doc rewritten 2026-12-11 (drift HIGH): \"Add webmcp: true\" now uses webmcp: true (was annotations/readOnlyHint), core webmcp.ts likewise, deleteOrder snippet shortened; harness updated verbatim."
    ],
    "links": []
   },
