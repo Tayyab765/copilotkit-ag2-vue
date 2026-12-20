@@ -170,12 +170,12 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     1
    ],
    "notes": [
-    "Issue: team doc ❌ Not Working (no reason given); the backend block imports modules the page never shows and builds no agent."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "links": []
   },
@@ -221,12 +221,12 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     2
    ],
    "notes": [
-    "Issue: team doc ❌ Not Working (no reason given); no agent shown writes the canvas items."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "links": []
   },

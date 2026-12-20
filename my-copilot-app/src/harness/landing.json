@@ -300,13 +300,13 @@
    "id": "tool-rendering",
    "label": "Tool Call Rendering",
    "group": "Controlled",
-   "status": "❌",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/vue/ag2/generative-ui/tool-rendering",
    "route": "/tool-rendering",
    "prompt": "What is the weather in Tokyo?",
    "notes": [
-    "Issue: team doc ❌ Not Working (no reason given); the backend block imports modules the page never shows and builds no agent."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "findings": [
     1
@@ -394,13 +394,13 @@
    "id": "shared-state-rendering",
    "label": "Render agent state in your app",
    "group": "Shared state",
-   "status": "❌",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/vue/ag2/shared-state/rendering-in-app",
    "route": "/shared-state-rendering",
    "prompt": "Mark the prototype item as done.",
    "notes": [
-    "Issue: team doc ❌ Not Working (no reason given); no agent shown writes the canvas items."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "findings": [
     2
