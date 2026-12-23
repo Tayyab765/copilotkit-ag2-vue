@@ -29,9 +29,8 @@ function runtimeFor(url: string, extra: Record<string, unknown> = {}) {
 const RUNTIMES: Record<string, string> = {
   "": AGENT_URL,
   "/mcp-apps": AGENT_URL,
-  // Tool Call Rendering: the page's agent.py defines get_weather but builds no agent or server (its imports
-  // are showcase modules the page never shows); the AG2 agent on /default stands in.
-  "/tool-rendering": AGENT_URL,
+  // Tool Call Rendering: the page's get_weather, on an ADDED AG2 agent (backend/pages/tool_rendering/agent.py).
+  "/tool-rendering": `${AG2_URL}/tool-rendering/chat`,
   "/shared-state": `${AG2_URL}/shared-state/chat`,
   "/hitl": `${AG2_URL}/hitl/chat`,
   "/subagents": `${AG2_URL}/subagents/chat`,

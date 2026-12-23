@@ -5,6 +5,8 @@
 #   /shared-state/chat       Shared State page's agent.py         (backend/pages/shared_state/agent.py, verbatim)
 #   /hitl/chat               HITL Overview page's step-1 agent.py (backend/pages/hitl/agent.py, verbatim)
 #   /subagents/chat          Sub-agents page's step-1 agent.py    (backend/pages/subagents/agent.py, verbatim)
+#   /tool-rendering/chat     Tool Call Rendering page's agent.py  (backend/pages/tool_rendering/agent.py: the page's
+#                            get_weather verbatim; the agent around it is ADDED)
 # Port 8651 (doc: 8000). Each page module is loaded on its own, so one that fails to import (its traceback goes to
 # the log) cannot take the other agents down.
 import importlib
@@ -57,6 +59,7 @@ for prefix, module in {
     "/shared-state": "pages.shared_state.agent",
     "/hitl": "pages.hitl.agent",
     "/subagents": "pages.subagents.agent",
+    "/tool-rendering": "pages.tool_rendering.agent",
 }.items():
     page_app = _load(module, "app")
     if page_app is not None:

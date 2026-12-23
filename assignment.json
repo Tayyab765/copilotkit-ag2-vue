@@ -175,7 +175,8 @@
     1
    ],
    "notes": [
-    "Team doc (2026-12-20): ✅ Working (was ❌)."
+    "Team doc (2026-12-20): ✅ Working (was ❌).",
+    "Note: the card reads parameters.city, the tool argument is location: the heading stays empty. The agent around the page's get_weather is ADDED (never shown). Two probes passed 2026-12-23."
    ],
    "links": []
   },

@@ -306,7 +306,8 @@
    "route": "/tool-rendering",
    "prompt": "What is the weather in Tokyo?",
    "notes": [
-    "Team doc (2026-12-20): ✅ Working (was ❌)."
+    "Team doc (2026-12-20): ✅ Working (was ❌).",
+    "Note: the card reads parameters.city, the tool argument is location: the heading stays empty. The agent around the page's get_weather is ADDED (never shown). Two probes passed 2026-12-23."
    ],
    "findings": [
     1
@@ -325,7 +326,12 @@
     {
      "path": "backend/pages/tool_rendering/agent.py",
      "startLine": 1,
-     "endLine": 67
+     "endLine": 94
+    },
+    {
+     "path": "backend/tools/__init__.py",
+     "startLine": 1,
+     "endLine": 23
     }
    ]
   },

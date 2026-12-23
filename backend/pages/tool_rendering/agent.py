@@ -1,6 +1,6 @@
 # Doc: Tool Call Rendering (docs.copilotkit.ai/vue/ag2/generative-ui/tool-rendering), "The backend tool definition",
-# src/agents/agent.py (verbatim). It imports modules the page never shows (tools, tools.types, ._header_forwarding,
-# ._loop_cap, ._request_context) and builds no Agent or server, so it cannot run; not served (FINDINGS.md).
+# src/agents/agent.py, verbatim down to the ADDED line. The modules it imports (tools, tools.types, ._header_forwarding,
+# ._loop_cap, ._request_context) are never shown: ADDED stand-ins. Served at /tool-rendering/chat (FINDINGS.md #1).
 
 from __future__ import annotations
 
@@ -65,3 +65,30 @@ async def get_weather(
         }
     )
 
+
+# ADDED: the page's block ends here and never builds the Agent or a server. Same shape and model as the agent.py of the
+# other AG2 Vue pages (HITL, Shared State), with the page's get_weather tool.
+from fastapi import FastAPI, Header
+from fastapi.responses import StreamingResponse
+from ag2.ag_ui import RunAgentInput
+
+agent = Agent(
+    name="assistant",
+    prompt="You are a helpful assistant. Use the get_weather tool for weather questions.",
+    config=OpenAIResponsesConfig(model="gpt-6-luna"),
+    tools=[get_weather],
+)
+
+stream = AGUIStream(agent)
+app = FastAPI()
+
+
+@app.post("/chat")
+async def run_agent(
+    message: RunAgentInput,
+    accept: str | None = Header(None),
+) -> StreamingResponse:
+    return StreamingResponse(
+        stream.dispatch(message, accept=accept),
+        media_type=accept or "text/event-stream",
+    )

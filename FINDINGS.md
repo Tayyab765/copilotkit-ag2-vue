@@ -5,11 +5,6 @@ Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, 
 
 ## Dev blockers
 
-### [Tool Call Rendering](https://docs.copilotkit.ai/vue/ag2/generative-ui/tool-rendering)
-**#1 Team doc: ❌ Not Working.**
-- **Doc:** the backend block (`src/agents/agent.py`) imports `from tools import (get_weather_impl, query_data_impl, ...)`, `from tools.types import Flight`, `._header_forwarding`, `._loop_cap` and `._request_context`, none of which the page shows. It defines `get_weather` but never builds an AG2 `Agent`, an `AGUIStream` or a server. The Vue `WeatherToolCard.vue` reads `parameters.city` and registers `z.object({ city: z.string() })`, while the backend `get_weather` takes `location`.
-- **Result:** team doc: not working. The harness keeps the block verbatim (`backend/pages/tool_rendering/agent.py`); it cannot be served.
-
 ### [Render agent state in your app](https://docs.copilotkit.ai/vue/ag2/shared-state/rendering-in-app)
 **#2 Team doc: ❌ Not Working.**
 - **Doc:** "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." The page shows only the Vue canvas. For the agent it says "the same agent" and links Shared State, whose AG2 agent writes only `language` (via `set_language`).
@@ -17,6 +12,7 @@ Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, 
 
 ## Minor notes
 
+- **#1** [Tool Call Rendering](https://docs.copilotkit.ai/vue/ag2/generative-ui/tool-rendering): `WeatherToolCard.vue` reads `parameters.city`, but the page's `get_weather` takes `location`, so the card's heading stays empty (the result shows). The backend block ends after `get_weather` (no `Agent`, no server) and imports modules the page never shows (`tools`, `tools.types`, `._header_forwarding`, `._loop_cap`, `._request_context`); `python-dotenv` has no install step. Harness: `ADDED:` stand-ins and agent.
 - **#3** Quickstart / all pages: the Vue quickstart sets up only `BuiltInAgent` (its callout says to use "your framework's quickstart" for an existing agent), and every guide page's `runtime-url="/api/copilotkit"` 404s on Vite (no proxy, no runtime for an AG2 agent shown). Harness: `server.agents.ts` + `backend/agent_server.py`.
 - **#4** Prebuilt Components / Threads Drawer: `agent-id` "my-agent" / "support" that nothing registers (team doc note for Prebuilt Components).
 - **#5** Threads Drawer / Headless Threads: need the CopilotKit Intelligence platform (team doc note); Headless Threads' `server.ts` uses `agent` and `verifyAppSession` without defining them.

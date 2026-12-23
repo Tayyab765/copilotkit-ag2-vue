@@ -8,6 +8,7 @@ dependencies = [
     # CHANGED: every agent.py on the pages imports fastapi and needs a server to run it; the install line lists neither.
     "fastapi",
     "uvicorn",
+    "python-dotenv",  # ADDED: Tool Call Rendering's agent.py imports dotenv; the page never installs it
 ]
 
 [tool.uv]
