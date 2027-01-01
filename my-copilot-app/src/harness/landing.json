@@ -555,12 +555,13 @@
    "id": "subagents",
    "label": "Sub-agents",
    "group": "Agent capabilities",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/vue/ag2/multi-agent/subagents",
    "route": "/subagents",
    "prompt": "Write one paragraph about how the product supports streaming.",
    "notes": [
+    "Issue: the live delegation log has no Vue code; the page's only frontend code is React.",
     "Team doc (AG2 > Guides (Vue)): ✅ Working."
    ],
    "findings": [

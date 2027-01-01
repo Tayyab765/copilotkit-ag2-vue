@@ -307,12 +307,13 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     9,
     10
    ],
    "notes": [
+    "Issue: the live delegation log has no Vue code; the page's only frontend code is React.",
     "Team doc (AG2 > Guides (Vue)): ✅ Working."
    ],
    "links": []

@@ -1,6 +1,6 @@
 # Findings: CopilotKit docs, AG2 + Vue
 
-Open doc defects for https://docs.copilotkit.ai/vue/ag2 (Vue 3 + Vite frontend, AG2 Python backend). Page statuses come from the team QA doc (`team-testing-doc.docx`, AG2 > Guides (Vue) and AG2 > Quickstart); MCP Apps (✅) and Build with agents (N/A) are not in it and were set by the owner. No probes were run to set statuses, except for the Declarative pages (Components and surfaces + sub-pages, AG2 main sidebar, Vue tab), which have no team-doc row for AG2 Vue and were set from two probes each.
+Open doc defects for https://docs.copilotkit.ai/vue/ag2 (Vue 3 + Vite frontend, AG2 Python backend). Page statuses come from the team QA doc (`team-testing-doc.docx`, AG2 > Guides (Vue) and AG2 > Quickstart); MCP Apps (✅) and Build with agents (N/A) are not in it and were set by the owner. No probes were run to set statuses, except for Sub-agents (2027-01-01, ❌ for the same gap as the other Vue harnesses, confirmed by the owner, overrules the team doc) and the Declarative pages (Components and surfaces + sub-pages, AG2 main sidebar, Vue tab), which have no team-doc row for AG2 Vue and were set from two probes each.
 Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, vue 3.5.46, vite 8.3.8, zod 4.6.7; ag2 1.4.0 (`ag2[ag-ui,openai]`), fastapi 0.165.0, uvicorn 0.55.0; Python 3.13.15, Node 24.21.0, npm 12.2.0; Microsoft Windows 11 Home Single Language. Docs: https://docs.copilotkit.ai/vue/ag2 (snapshot 2026-12-10); the Declarative pages: https://docs.copilotkit.ai/ag2/generative-ui/components (read 2026-12-10).
 
 ## Dev blockers
@@ -9,6 +9,11 @@ Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, 
 **#2 Team doc: ❌ Not Working.**
 - **Doc:** "Ask the agent to mark the prototype item as done. The item's `data-done` changes to `true` on the canvas without a page reload." The page shows only the Vue canvas. For the agent it says "the same agent" and links Shared State, whose AG2 agent writes only `language` (via `set_language`).
 - **Result:** team doc: not working. No agent on either page writes the canvas's `items`.
+
+### [Sub-agents](https://docs.copilotkit.ai/vue/ag2/multi-agent/subagents)
+**#9 The delegation log has no Vue code.**
+- **Doc:** "On the frontend, the delegation log is a reactive render of the `delegations` slot" is followed by no code. "Track delegations with `agent.subscribe`" is React (`components/agent-panel.tsx`, `@copilotkit/react-core/v2`), and so are the Code tab's frontend files. `src/agents/subagents.py` also imports `._loop_cap` and `._state`, never shown.
+- **Result:** the step-1 `agent.py` delegates (researcher, then writer, both finished; 2 of 2 backend runs, 2027-01-01), but the Vue app shows only the final reply, with no sign of a delegation. The log has to be written by hand for Vue.
 
 ## Minor notes
 
@@ -19,7 +24,6 @@ Stack: @copilotkit/vue 1.90.0, @copilotkit/runtime 1.90.0, @ag-ui/client 1.0.5, 
 - **#6** WebMCP: `OrderSearch.vue` calls `searchOrders()`, which the page never defines; stubbed in the harness.
 - **#7** Shared State: the Vue `SharedWorkspace.vue` renders `notes` and writes `preferences.tone`, while the page's AG2 agent reads and writes only `language`; the `long_running_task` block is never added to an agent.
 - **#8** HITL Overview: the agent's prompt tells the model to call the frontend tool `offerOptions`, but the Vue code registers `schedule_meeting`; the interrupt step's frontend is React only (`page.tsx`, `@copilotkit/react-core/v2`).
-- **#9** Sub-agents: the only frontend code is React (`components/agent-panel.tsx`); "Rendering a live delegation log" has no code; `src/agents/subagents.py` imports `._loop_cap` and `._state`, never shown.
 - **#10** Shared State / HITL / Sub-agents: every `agent.py` imports `fastapi` and needs `uvicorn`; the only install line (`pip install "ag2[ag-ui,openai]>=1.1.2"`, Sub-agents) lists neither, and no page says how to start the server.
 - **#11** MCP Apps: `agents: { default: agent }` uses an undefined `agent`; the server URL is the `mcp.example.com` placeholder.
 - **#12** Governed Actions: no agent shown; `handleApproval` calls `executeSideEffect`, never defined.
